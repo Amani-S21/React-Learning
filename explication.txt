@@ -1,0 +1,58 @@
+REACT JS
+================================================
+
+INTODUCTION
+
+React : est une bibliotheque JavaScript open source utilisee pour developper des interfaces (user interfaces) notamment pour les applications web
+
+elle permet de construire des interfaces dynamiques, interactives et reutilisables en divisant une application web en plusieurs petits elements appeles composant
+
+React a ete facebook aujourd'hui appele Meta.
+
+pourquoi utiliser React ??????
+- reutilisation du code : un composant peut etre utilise plusieurs fois dans une meme application
+- interface dynamique : lorsque les donnees changent, react peut actualiser automatiquement les elements concernes de l'interface
+- organisation du code : on peut diviser une grande application en plusieurs petits composants
+- performance : react utiulise un mecanisme de comparaison des changements dans l'interfce pour mettre a jour le DOM de maniere efficae
+- ecosysteme : react dispose de nombreuses bibliotheques complementaires permettant d'ajouter des fonctionnalites a une application
+
+DIFFERENCE ENTRE HTML, CSS, JS, React
+html : creer la structure d'une page web
+Css : gerer le design et le presentation
+Js : ajouter la logique et l'interactivite
+react : permet construire des interfaces utilisateur avec des composants
+
+une bibliotheque met a disposition des fonctionnalites que le developpeur peut utiliser dans son projet
+un framework propose generalement une structure et des conventions plus completes pour organiser une application
+
+SPA : Signle Page Application c.a.d application monopage
+SPA c'est une application web qui charge principalement un document HTML et actualise son contenu sans recharger completement la page a chaque navigation
+
+====================================================================
+PREPARATION DE L'ENVIRONNEMENT
+
+LES OUTILS NECESSAIRES
+
+- Node.js : est un environnement d'execution javascript qui permet d'executer JavaScript en dehors du navigateur
+ils est necessaire pour utiliser les outils de developpement React, node -v
+
+- npm : veut dire Node Pacakage manager, cest un gestionnaire de paquets Javascript qui permet d'installer les bibliotheques, de gerer les dependences, 
+d'executer les srcipts d'un projet et de gerer les versions des paquets, npm -v
+
+- visual studio code : c'est notre editeur de code 
+
+- chrome ou microsoft edge : nous allons utiliser un navigateur pur visualiser nmotre application
+
+===============================================================================
+CREATION DU PREMIER PROJET REACT AVEC VITE ET npm
+
+Vite : est un outil de developpement frontend qui permet de creeer et de lancer rapidement des projets modernes avec react 
+
+
+COMMANDES NPM UTILISEES
+
+- npm create vite@latest : crer un projet avec Vite
+- npm install : installer les dependances
+- npm run dev : lancer le serveur de developpement
+- npm run build : construire la version de production
+npm run preview : Previsualiser la version de production 

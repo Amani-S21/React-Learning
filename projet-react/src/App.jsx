@@ -107,18 +107,83 @@
 
 
 
-import Header from "./components/Header";
-import Navbar from "./components/Navbar";
-import Main from "./components/Main";
-import Footer from "./components/Footer";
+// import Header from "./components/Header";
+// import Navbar from "./components/Navbar";
+// import Main from "./components/Main";
+// import Footer from "./components/Footer";
 
-function App(){
-  return(
+// // import { Header, Footer } from "./components/Header";
+
+// function App(){
+//   return(
+//     <div>
+//       <Header/>
+//       <Navbar/>
+//       <Main/>
+//       <Footer/>
+//     </div>
+//   )
+// }
+
+// export default App
+
+
+// import StudentCard from "./StudentCard";
+
+// function App(){
+
+//   return (
+//     // <div>
+//     //   <h1>LISTE DES ETUDIANTS</h1>
+
+//     //   <StudentCard
+//     //   nom = "Deogracis Bahati"
+//     //   filiere= "Informatique"
+//     //   age={24}
+//     //   inscrit={false}
+//     //   />
+//     // </div>
+
+
+//     <div>
+//       <StudentCard
+//       nom= "Julien"
+//       />
+//       <StudentCard/>
+//     </div>
+//   )
+// }
+
+// export default App
+
+
+import StudentCard from "./StudentCard";
+import Competences from "./competences";
+
+function App() {
+  const etudiant = {
+    nom : "Julien bahati",
+    age: 32,
+    filiere: "Informatique",
+    niveau: "Licence"
+  }
+
+  const competences = [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "REACT",
+    "FASTAPI",
+    "PHP"
+  ]
+
+  return (
     <div>
-      <Header/>
-      <Navbar/>
-      <Main/>
-      <Footer/>
+      <StudentCard etudiant={etudiant}/>
+
+      <h1>MES COMPETENCES</h1>
+      <competences liste={competences}/>
+      
     </div>
   )
 }

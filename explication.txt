@@ -55,4 +55,50 @@ COMMANDES NPM UTILISEES
 - npm install : installer les dependances
 - npm run dev : lancer le serveur de developpement
 - npm run build : construire la version de production
-npm run preview : Previsualiser la version de production 
+- npm run preview : Previsualiser la version de production 
+
+JSX signifie JavaScript XML, c'est une extension de syntaxe JavaScript qui permet d'ecrire une 
+structure ressemblant au HTML directement dans le code Javascript
+
+regles fondamentales de JSX
+- en JSX un composant doit retourner un seul element racine
+- eN jsx toutes les balises doivent etre fermees
+- utiliser clasName au lieu de class, parce que le clasName est la propriete utilisee par react pour definir la classse CSS d'un element
+- utiliser htmlFor au lieu de for 
+- respeter la case des proprietes ex : html - onclick, onchange, tabindex, JSX - onClick, onChange, tabIndex
+- le nom d'un composant doit toujours commencer avec une lettre Majuscule
+
+Dans JSX les accolades permettent d'inserer des expressions javascript
+
+utiliser les conditions dans JSX- l'operateur ternaire
+condition ? valeursivrai : valeursifaux
+
+operateur logique
+
+composant reat est une partie independante et reutilisabl ed'une interface utilisateur
+ca peut representer un bouton, unmenu de navigation, un formulaire, une carte etudiant, un table, une page complete
+les composants permettrent de diviser une application en petite s parties faciles a developper et a maintainir
+
+composant fonctionnel est un composant cree a partir d'une fonction javascript
+
+
+une prop (Proprety) est une donnee transmise d'un composant parent vers un composant enfant
+
+les props permettent aux composants de recevoir des informations depuis le composant qui les utilise
+
+elles rendent aussi les composants dynamiques et reutilisables
+
+comprendre la relation parent enfant
+========================================
+
+dans react, un composant peut utiliser un autre composant
+le composant qui utilise un autre composant est appele parent
+le composant utilise est appele enfant
+
+la destructuration est une fonctionnalite JS qui permet d'extraire directement les proprietes d'un objet
+
+
+pourquoi trnmettre une fonction ??
+le props peuvent egalement transmettre une fonction cela permet au composant enfant de 
+declencher une action definie dasn son parent
+

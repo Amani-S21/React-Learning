@@ -159,8 +159,10 @@
 
 import StudentCard from "./StudentCard";
 import Competences from "./competences";
+import Boutton from "./Button";
 
 function App() {
+
   const etudiant = {
     nom : "Julien bahati",
     age: 32,
@@ -177,13 +179,24 @@ function App() {
     "PHP"
   ]
 
+  function direBonjour(){
+    alert("Bonjour, Bienvenue dans React Learning")
+  }
+
   return (
     <div>
       <StudentCard etudiant={etudiant}/>
-
-      <h1>MES COMPETENCES</h1>
-      <competences liste={competences}/>
       
+      <div>
+        <h1>Mes competences</h1>
+        <Competences liste={competences} />
+      </div>
+
+      <div>
+        <h2>Communication entre composant</h2>
+        <Boutton action={direBonjour}/>
+      </div>
+
     </div>
   )
 }

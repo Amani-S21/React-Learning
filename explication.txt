@@ -102,3 +102,36 @@ pourquoi trnmettre une fonction ??
 le props peuvent egalement transmettre une fonction cela permet au composant enfant de 
 declencher une action definie dasn son parent
 
+
+evenement est une action realisee par l'utilisateur ou le navigateur
+
+un state ou etat represente une donnee qu'un composant react peut gerer et modifier au cours 
+de son fonctionnement
+
+lorsqu'un etat change avec son mecanisme de mise a jour, react relance le rendu composant pour
+afficher les nouvelles donnes
+
+pourquoi utiliser le state : parce que modifier une variable JavaSvcript ordinaire ne 
+demande pas a react de refaire le rendu du composant
+
+useState : est un hook react qui permet de creer et gerer un etat dans un composant fonctionnel
+pour l'utiliser nous devons l'importer depui react
+
+const [valeur, setValueur] = userState(valeurInitiale)
+valeur = contient la valeur actuelle
+setValueur = onction permettant de modiifer la valeur
+userState = initialise l'etat
+valeurInitiale = premiere valuer de l'etat
+
+setCompteur(prev => prev + 1), cette methode est particuleirement utile lorsque la noubvelle 
+valeur depend de l'ancienne 
+
+!prev inverse la valeur preceente
+
+...prev permet de conserver les anciens elements et d'ajouter un nouvel element
+
+FORMULAIRE EN REACT ET LA GESTION DES DONNEES SAISIES
+
+formulaire controle, dans react un formulaire controle les valeurs des champs sont gerer 
+par le state du composant
+autrement dit, react connait la valeur de champs grace a useState
